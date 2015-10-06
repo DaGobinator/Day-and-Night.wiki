@@ -1,4 +1,3 @@
 - shaders/lighting.
-- camera following player.
-- 
+- camera following player. 
 
