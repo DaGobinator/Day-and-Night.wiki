@@ -1,1 +1,4 @@
-to-do
+- shaders/lighting.
+- camera following player.
+- 
+
